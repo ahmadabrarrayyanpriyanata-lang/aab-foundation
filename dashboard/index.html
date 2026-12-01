@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AAB Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header><div><p class="eyebrow">AUTONOMOUS AI BUSINESS</p><h1>Business Control</h1><p class="muted">Fondasi v0.1 · Local development</p></div><span class="pill">SIMULATION</span></header>
+    <section class="cards">
+      <article><p class="muted">API status</p><h2 id="health">Memeriksa…</h2></article>
+      <article><p class="muted">Pending approvals</p><h2 id="pending">—</h2></article>
+      <article><p class="muted">Queued tasks</p><h2 id="queued">—</h2></article>
+    </section>
+    <section class="panel"><h2>Buat task</h2><form id="taskForm"><input id="title" placeholder="Contoh: Riset ide template digital" required><textarea id="description" placeholder="Deskripsi tugas"></textarea><button>Tambahkan task</button></form></section>
+    <section class="panel"><h2>Approval queue</h2><p class="muted">Permintaan hanya dicatat. Belum ada tindakan eksternal yang dijalankan.</p><div id="approvals">Memuat…</div></section>
+    <section class="panel"><h2>Tasks</h2><div id="tasks">Memuat…</div></section>
+    <footer>Jangan masukkan password, token, data identitas, atau informasi pembayaran ke dashboard demo ini.</footer>
+  </main><script src="app.js"></script>
+</body></html>

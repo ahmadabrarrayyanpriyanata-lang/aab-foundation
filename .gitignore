@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database backups and temporary files
+*.db-journal
+*.sqlite-journal
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.DS_Store
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Accidental empty files
+=0.115,
+=0.30,
+
+# Editor and IDE
+.vscode/
+.idea/
